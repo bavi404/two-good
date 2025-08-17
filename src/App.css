@@ -1,0 +1,12 @@
+/* Global styling for the Two Good Company website */
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Universal box-sizing reset */
+* {
+  box-sizing: border-box;
+}
